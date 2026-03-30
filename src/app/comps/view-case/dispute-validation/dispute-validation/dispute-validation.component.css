@@ -1,0 +1,166 @@
+.dispute-validation-component {
+  margin: 0 50px;
+}
+
+.bordered-content {
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 5px;
+  background-color: skyblue;
+}
+
+.header {
+  width: 100%;
+  height: 35px;
+  flex-shrink: 0;
+  margin: 0 0 12px 0;
+  background: var(--009-fc-1, #009FC1);
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+
+.child-header {
+  width: 300px;
+  font-size: 18px;
+  font-family: Helvetica;
+  color: #000;
+  margin-bottom: 15px;
+}
+
+.input-row .col-4 {
+  padding: 5px 0px;
+}
+
+.rectangle-div {
+  width: 100%;
+  border-radius: 6px;
+  background-color: rgba(0, 159, 193, 0.18);
+  height: 50px;
+  margin: 10px 0;
+}
+
+.visa-validation-text {
+  font-size: 15px;
+  line-height: 140%;
+  font-weight: 500;
+  font-family: "Helvetica Neue";
+  color: #000;
+  text-align: left;
+  padding: 12px 15px;
+}
+
+.input-label {
+  color: #737373;
+  font-family: Helvetica;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  margin-bottom: 5px;
+}
+
+
+.col2 {
+  color: #737373;
+  font-family: Helvetica;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.col1 {
+  flex-shrink: 0;
+  border-radius: 10px;
+  align-items: center;
+  color: #009FC1;
+  border-radius: 6px;
+  background-color: rgba(0, 159, 193, 0.18);
+  height: 26px;
+  border: none;
+  padding: 8px 0 0 5px;
+}
+
+.bordered-content {
+  width: 1296px;
+  height: 67px;
+  flex-shrink: 0;
+  border-radius: 6px;
+  background: rgba(0, 159, 193, 0.18);
+  color: #000;
+  font-family: Helvetica;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 140%;
+  /* 19.6px */
+}
+
+.submit {
+  display: flex;
+  width: 100px;
+  height: 10px;
+  padding: 10px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  border: 1px solid #009FC1;
+  background: #009FC1
+}
+
+.submit button {
+  color: #009FC1;
+}
+
+
+.cancel {
+  display: flex;
+  width: 100px;
+  height: 10px;
+  padding: 10px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  border: 1px solid #009FC1;
+}
+
+.cancel button {
+  color: #009FC1;
+}
+
+.buttons-container {
+  display: flex;
+  /* Distribute space between the buttons */
+}
+
+.processMessage {
+  color: var(--737373, #737373);
+  font-family: Helvetica;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.star {
+  color: var(--e-80000, #E80000);
+  font-family: Helvetica;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+
+}
+
+
+.radio-btn {
+  color: #000;
+  font-family: Helvetica;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal
+}

@@ -1,0 +1,203 @@
+.case-registered-component {
+  margin: 0 50px;
+}
+
+.case-registered {
+  font-size: 16px;
+  font-family: Helvetica;
+  color: #000;
+  text-align: left;
+  display: inline-block;
+}
+
+.input-row .col-4 {
+  padding: 5px 0px;
+}
+
+.on-submit-instruction {
+  font-size: 15px;
+  line-height: 140%;
+  font-weight: 500;
+  font-family: 'Helvetica Neue';
+  color: #000;
+  text-align: left;
+  padding: 12px 20px;
+  margin: 12px 0;
+}
+
+.col {
+  flex: 1;
+  margin-right: 50px;
+}
+
+.input-label {
+  color: #737373;
+  font-family: Helvetica;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  margin-bottom: 5px;
+}
+
+.input-val {
+  flex-shrink: 0;
+  border-radius: 10px;
+  align-items: center;
+  color: #009FC1;
+  border-radius: 6px;
+  background-color: rgba(0, 159, 193, 0.18);
+  height: 26px;
+  border: none;
+  padding: 8px 0 0 5px;
+}
+
+/* .row {
+    display: flex;
+    flex-direction: column;
+  } */
+
+
+
+
+
+.container {
+  display: flex;
+  flex-direction: row;
+}
+
+.onsubmitmessage {
+  height: 45px;
+  flex-shrink: 0;
+  border-radius: 6px;
+  background: rgb(0 239 56 / 34%);
+}
+
+#submit {
+  display: flex;
+  width: 120px;
+  height: 30px;
+  padding: 10px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  border: 1px solid #009FC1;
+  background: #009FC1;
+  color: #FFF;
+}
+
+
+
+#cancel {
+  display: flex;
+  width: 120px;
+  height: 30px;
+  padding: 10px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  background: #FFF;
+  border: 1px solid #009FC1;
+  color: #009FC1;
+}
+
+
+.buttons-container {
+  display: flex;
+  /* Distribute space between the buttons */
+}
+
+#Back {
+  font-family: Helvetica;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  /* text-decoration-line: underline; */
+  color: #009FC1;
+  border: 1px solid #009FC1;
+  background: #FFF;
+
+}
+
+
+
+
+.col1 {
+  width: 150px;
+  height: 34px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  align-items: center;
+  background: rgba(11, 21, 161, 0.18);
+  color: #009FC1;
+}
+
+.col1 {
+  flex: 1;
+  /* Occupy equal space within the row */
+  margin-right: 150px;
+}
+
+.header {
+  color: #000;
+  font-family: Helvetica;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.col2 {
+  color: #737373;
+  font-family: Helvetica;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+
+.header {
+  width: 1447px;
+  height: 70px;
+  flex-shrink: 0;
+}
+
+.header {
+  background: #009FC1;
+  box-shadow: 0px 3px 3px 0px rgba(0, 0, 0, 0.25);
+}
+
+
+
+
+
+
+.transaction-table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.header-cell {
+  background-color: #009FC1;
+  border-bottom: 1px solid #ddd;
+  /* Add border to right side only */
+  padding: 8px;
+  text-align: left;
+  color: white;
+}
+
+.data-row {
+  border-bottom: 1px solid #ddd;
+  /* Add border to bottom of each row */
+}
+
+.data-cell {
+  padding: 8px;
+  text-align: left;
+}

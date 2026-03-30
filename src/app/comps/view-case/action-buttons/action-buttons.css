@@ -1,0 +1,39 @@
+.button.primary {
+  cursor: pointer;
+  /* Show pointer cursor on hover */
+  display: flex;
+  width: 100px;
+  height: 35px;
+  padding: 10px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+
+  border-radius: 8px;
+  background: var(--009-fc-1, #009FC1);
+  border-width: 0;
+  margin-right: 25px;
+  cursor: pointer;
+}
+
+.button.secondary {
+  display: flex;
+  width: auto;
+  height: 35px;
+  padding: 10px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+
+  cursor: pointer;
+  margin-right: 25px;
+  /* Show pointer cursor on hover */
+}
+
+.button-container {
+  margin: 0 40px;
+  display: flex;
+  padding: 15px;
+}

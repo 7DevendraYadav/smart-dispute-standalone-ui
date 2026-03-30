@@ -1,0 +1,190 @@
+.dispute-questionnaire-component {
+    margin: 0 50px;
+}
+
+.child-header {
+    width: 300px;
+    font-size: 18px;
+    font-family: Helvetica;
+    color: #000;
+    margin: 15px 0;
+}
+
+.heading {
+    color: #000;
+    font-family: Helvetica;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.header {
+    width: 100%;
+    height: 35px;
+    flex-shrink: 0;
+    margin: 0 0 12px 0;
+    background: var(--009-fc-1, #009FC1);
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+
+#submit {
+    cursor: pointer;
+    /* Show pointer cursor on hover */
+    display: flex;
+    width: 100px;
+    height: 35px;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+
+    border-radius: 8px;
+    background: var(--009-fc-1, #009FC1);
+    border-width: 0;
+    margin-right: 25px;
+}
+
+.button-container {
+    display: flex;
+
+}
+
+
+#clear {
+    border-radius: 8px;
+    border: 1px solid var(--009-fc-1, #009FC1);
+}
+
+#clear {
+    display: flex;
+    width: 100px;
+    height: 35px;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+    cursor: pointer;
+    /* Show pointer cursor on hover */
+}
+
+.btn-submit {
+    background-color: initial;
+    /* This resets the background color */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.btn-clear {
+    background-color: initial;
+    /* This resets the background color */
+    color: #009FC1;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.lable-c {
+    color: var(--737373, #737373);
+    font-family: Helvetica;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin: 10px 0 5px 0;
+}
+
+.container1 {
+    color: #000;
+    font-family: Helvetica;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+#dropOption {
+    color: #000;
+    font-family: Helvetica;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 14px;
+    /* 100% */
+}
+
+.container {
+    color: #000;
+    font-family: Helvetica;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+
+.sub-h {
+    color: #000;
+    font-family: Helvetica;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+#disputeDropdown {
+    width: 416px;
+    height: 34px;
+    flex-shrink: 0;
+
+    border-radius: 5px;
+    border: 1px solid #A7A8AA;
+    background: #FFF;
+    box-shadow: 0px 4px 4px 0px rgba(12, 108, 173, 0.12);
+
+}
+
+.dispute-amount {
+    width: 300px;
+    font-size: 14px;
+    line-height: 14px;
+    font-family: Helvetica;
+    color: #000;
+}
+
+#commentBox {
+    width: 746px;
+    height: 133px;
+    flex-shrink: 0;
+
+    border-radius: 5px;
+    border: 1px solid #A7A8AA;
+    background: #FFF;
+    box-shadow: 0px 4px 4px 0px rgba(12, 108, 173, 0.12);
+}
+
+.star {
+    color: var(--e-80000, #E80000);
+    font-family: Helvetica;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+
+}
+
+#receiptDate,
+#receiptTime {
+    width: 306px;
+    height: 34px;
+    flex-shrink: 0;
+
+    border-radius: 5px;
+    border: 1px solid #A7A8AA;
+    background: #FFF;
+    box-shadow: 0px 4px 4px 0px rgba(12, 108, 173, 0.12);
+}

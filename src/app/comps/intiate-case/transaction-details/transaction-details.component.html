@@ -1,0 +1,61 @@
+<div>
+  <div class="header-text">Search Results</div>
+  <p *ngIf="msg">{{ msg }}</p>
+  <table class="table">
+    <thead>
+      <tr>
+        <th>Account Number</th>
+        <th>Account Type</th>
+        <th>Account Status</th>
+      </tr>
+    </thead>
+    <tbody *ngIf="customerDetail">
+      <tr>
+        <td>{{ customerDetail.acctNo }}</td>
+        <td>Savings</td>
+        <td>{{ customerDetail.acctStat}}</td>
+      </tr>
+    </tbody>
+    <tbody *ngIf="!customerDetail">
+      <tr>
+        <td colspan="4">No accounts to display</td>
+      </tr>
+    </tbody>
+  </table>
+  <div>
+    <div class="header-text">Transaction Summary</div>
+    <p *ngIf="msg">{{ msg }}</p>
+    <table class="table">
+      <thead>
+        <tr>
+          <th><input type="checkbox" [(ngModel)]="allSelected"  [checked]="allSelected" [(checked)]="allSelected"  (change)="selectAll($event)"/></th>
+          <th>Tran date</th>
+          <th>Description</th>
+          <th>Reference number</th>
+          <th>Merchant name </th>
+          <th>Mechant category</th>
+          <th>Dispute amount</th>
+        </tr>
+      </thead>
+      <tbody *ngIf="customerDetail && customerDetail.transactions">
+        <tr *ngFor="let trans of customerDetail.transactions">
+          <td><input type="checkbox" [(ngModel)]="trans.isSelected"  [checked]="trans.isSelected" [(checked)]="trans.isSelected"  (change)="selectIt($event)"/></td>
+          <td>{{ trans.tranDt }}</td>
+          <td>{{ trans.tranDesc }}</td>
+          <td>{{ trans.refNo }}</td>
+          <td>{{ trans.merchantName }}</td>
+          <td>{{ trans.merchantCategory }}</td>
+          <td>{{ trans.tranAmt }}</td>
+        </tr>
+      </tbody>
+      <tbody *ngIf="!customerDetail || (customerDetail && customerDetail.transactions.length==0)">
+        <tr><td colspan="8">No transactions to display</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <br/>
+  <div class="row button-container">
+    <div class="col-12">
+        <button id="Claim" name="Claim" class="button primary" (click)="registerCase()">Claim</button>
+    </div>
+  </div>

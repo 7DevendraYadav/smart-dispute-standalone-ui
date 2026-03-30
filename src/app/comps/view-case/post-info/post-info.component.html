@@ -1,0 +1,154 @@
+<div class="view-transaction-component">
+  <div class="view-transaction">View transaction and order details</div>
+  <div class="rectangle-div">
+    <div class="review-order-details">Review order details for further information on the transaction. </div>
+  </div>
+  <div class="issuer-transaction-data">Issuer transaction data</div>
+  <div class="row input-row">
+    <div class="col-4">
+      <div class="label">
+        <label for="field1" class="input-label">Transaction Type</label>
+      </div>
+      <div class="field-set">
+        <input type="text" id="field1" name="field1" value={{transactionData.tranDesc}} disabled>
+      </div>
+    </div>
+    <div class="col-4">
+      <div class="col">
+        <label for="field2" class="input-label">Merchant name</label>
+      </div>
+      <div class="col">
+        <input type="text" id="field2" name="field2" value={{transactionData.merchantName}} disabled>
+      </div>
+    </div>
+    <div class="col-4">
+      <div class="col">
+        <label for="field3" class="input-label">Card present</label>
+      </div>
+      <div class="col">
+        <input type="text" id="field3" name="field3" disabled>
+      </div>
+    </div>
+    <div class="col-4">
+      <div class="col">
+        <label for="field3" class="input-label">Transaction date</label>
+      </div>
+      <div class="col">
+        <input type="text" id="field3" name="field3" value={{transactionData.tranDt}} disabled>
+      </div>
+    </div>
+    <div class="col-4">
+      <div class="col">
+        <label for="field3" class="input-label">Merchant category</label>
+      </div>
+      <div class="col">
+        <input type="text" id="field3" name="field3" value={{transactionData.merchantCategory}} disabled>
+      </div>
+    </div>
+    <div class="col-4">
+      <div class="col">
+        <label for="field3" class="input-label">POS entry mode</label>
+      </div>
+      <div class="col">
+        <input type="text" id="field3" name="field3" disabled>
+      </div>
+    </div>
+    <div class="col-4">
+      <div class="col">
+        <label for="field3" class="input-label">Transaction time</label>
+      </div>
+      <div class="col">
+        <input type="text" id="field3" name="field3" value={{transactionData.tranDt}} disabled>
+      </div>
+    </div>
+    <div class="col-4">
+      <div class="col">
+       <label for="field3" class="input-label">Merchant address</label>
+       
+      </div>
+      <div class="col">
+        <input type="text" id="field3" name="field3" value={{transactionData.merchantDescription}} disabled>
+      <!---  <div contenteditable="true" id="field3" name="field3" style="width: 220px; height: 70px; border-radius: 6px; border: none;background-color: rgba(0, 159, 193, 0.18);"></div>-->
+ 
+      </div>
+    </div>
+    <div class="col-4">
+      <div class="col">
+        <label for="field3" class="input-label">Cardholder id method</label>
+      </div>
+      <div class="col">
+        <input type="text" id="field3" name="field3" disabled>
+      </div>
+    </div>
+    <div class="col-4">
+      <div class="col">
+        <label for="field3" class="input-label">Authorization Code</label>
+      </div>
+      <div class="col">
+        <input type="text" id="field3" name="field3" value={{transactionData.authCode}} disabled>
+      </div>
+    </div>
+   
+    <div class="col-4">
+      <div class="col">
+        <label for="field3" class="input-label">EC MOTO description</label>
+      </div>
+      <div class="col">
+        <input type="text" id="field3" name="field3" disabled>
+      </div>
+    </div>
+ 
+    <div class="col-4">
+      <div class="col">
+        <label for="field3" class="input-label">Authorization date</label>
+      </div>
+      <div class="col">
+        <input type="text" id="field3" name="field3" disabled>
+      </div>
+    </div>
+  </div>
+  <div *ngIf="viewTransactionData">
+    <p *ngIf="msg">{{ msg }}</p>
+    <!-- <p>Transaction Type:{{viewTransactionData.mechantName}}</p>
+    <p>Merchant Name:{{viewTransactionData.transactionDateFrom}}</p>
+    <p>Merchant Category:{{viewTransactionData.merchantCategory}}</p> -->
+    <div class="row input-row"></div>
+ 
+  </div>
+  <div *ngIf="viewTransactionData">
+    <p *ngIf="msg">{{ msg }}</p>
+    <!-- <p>Transaction Type:{{viewTransactionData.mechantName}}</p>
+    <p>Merchant Name:{{viewTransactionData.transactionDateFrom}}</p>
+    <p>Merchant Category:{{viewTransactionData.merchantCategory}}</p> -->
+    <div class="row input-row"></div>
+
+  </div>
+
+  <!-- <div class="issuer-transaction-data">Data provided by Visa</div>
+
+  <div class="anchor-tags">
+    <div class="anchor-tag-el">transaction details</div>
+    <div class="anchor-tag-el">Reservation details</div>
+    <div class="anchor-tag-el">Order details</div>
+    <div class="anchor-tag-el">Authorization data</div>
+  </div> -->
+  <!--<button (click)="viewTransactions()">Resolvedispute</button>-->
+  <div class="resolve-dispute">
+    <div class="do-the-order">Please provide more justification:</div>
+  </div>
+  <div class="radio-btn">    
+
+    <input type="text" id="field3" name="field3"  [(ngModel)]="needOrderDetailsHelp"
+      (change)="orderDetailsSelectionChange($event)">
+  </div>
+
+  <!--<div>
+    <button type="button" (click)="submit()">Submit</button>
+    <button type="button" (click)="clear()">Clear</button>
+   
+  </div>-->
+  <!-- <div class="button-container">
+    <button type="button" (click)="submit()" id="view_trabsaction_submit">Submit</button>
+    <button type="button" (click)="clear()" id="view_trabsaction_clear">Cancel</button>
+  </div> -->
+</div>

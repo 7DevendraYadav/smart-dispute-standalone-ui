@@ -1,0 +1,98 @@
+<!-- <p>dispute-questionnaire works!</p> -->
+
+<!-- <div class="header"></div> -->
+
+<!-- <div class="heading"> <p>Dispute Questionaire</p></div>
+<hr> -->
+<div class="dispute-questionnaire-component">
+  <div class="lable-c"><label>Dispute Category <b class="star">*</b></label></div>
+
+  <div class="">
+    <input class="radio-btn" type="radio" name="disputeCategory" value="Fraud"
+      [checked]="smartDisputeObj?.disputeCategory === 'Fraud'" (change)="selectedDisputeCategoryChange('Fraud')">
+    <label for="disputeCategory1">Fraud</label>
+
+    <div>
+      <input type="radio" name="disputeCategory" value="Authorization error"
+        [checked]="smartDisputeObj?.disputeCategory === 'Authorization error'"
+        (change)="selectedDisputeCategoryChange('Authorization error')">
+      <label for="disputeCategory2">Authorization error</label>
+    </div>
+    <div>
+      <input type="radio" name="disputeCategory" value="Consumer disputes"
+        [checked]="smartDisputeObj?.disputeCategory === 'Consumer disputes'"
+        (change)="selectedDisputeCategoryChange('Consumer disputes')">
+      <label for="disputeCategory3">Consumer disputes</label>
+    </div>
+    <div>
+      <input type="radio" name="disputeCategory" value="Processing error"
+        [checked]="smartDisputeObj?.disputeCategory === 'Processing error'"
+        (change)="selectedDisputeCategoryChange('Processing error')">
+      <label for="disputeCategory4">Processing error</label>
+    </div>
+  </div>
+
+  <div class="lable-c"><label>Dispute amount</label></div>
+  <div class="dispute-amount"></div>
+
+  <div class="child-header">Consumer dispute questionnaire</div>
+  <div class="lable-c">
+    <label for="disputeDropdown">Dispute is due to<b class="star">*</b> </label>
+  </div>
+  <select id="disputeDropdown" name="disputeDropdown" (change)="onDisputeReasonChange($event)"
+    [(ngModel)]="disputeQuestionnaire.disputeDueReason">
+    <option id="dropOption" value="Option1">Merchandise/Services Not Recevied</option>
+
+    <!-- Add more options as needed -->
+  </select>
+
+  <div class="lable-c">
+    <label>What was not received?<b class="star">*</b> </label>
+  </div>
+  <div class="" #whatWasNotReceived>
+    <input type="radio" id="notrecevied" name="notRecevied" value="option5"
+      [checked]="smartDisputeObj?.whatNotReceived === 'Merchandise'"
+      (change)="whatNotReceivedSelectionChange('Merchandise')">
+    <label for="notrecevied">Merchandise</label>
+
+    <div>
+      <input type="radio" id="notrecevied1" name="notRecevied" value="options6"
+        [checked]="smartDisputeObj?.whatNotReceived === 'Services'"
+        (change)="whatNotReceivedSelectionChange('Services')">
+      <label for="notrecevied1">Service</label>
+    </div>
+  </div>
+
+  <div class="lable-c">
+    <p>Provide description of what was purchased and an explanation of dispute</p>
+  </div>
+  <textarea id="commentBox" name="commentBox" [(ngModel)]="comment"></textarea>
+  <label for="commentBox"></label>
+  <br>
+  <div class="lable-c">
+    <label for="receiptDate">What was the last expected receipt date?<b class="star">*</b></label>
+  </div>
+  <input type="date" id="receiptDate" name="lastExpectedReceiptDate"
+    (input)="captureLastExpectedReceipt($event, 'date')">
+  <br>
+  <br>
+  <div class="lable-c">
+    <label for="receiptDate">What was the last expected receipt time?<b class="star">*</b></label>
+  </div>
+  <input type="time" id="receiptTime" name="receiptTime" (input)="captureLastExpectedReceipt($event, 'time')">
+  <br>
+  <br>
+
+
+
+  <!-- <div class="lable-c">
+    <p>Did the cardholder cancel prior to the expected date?<b class="star">*</b></p>
+  </div> -->
+
+
+
+  <!-- <div class="button-container">
+  <button type="button" class="btn-submit" id="submit" class="col" name="clear" (click)="submit()">Submit</button>
+  <button type="button" class="btn-clear" id="clear" class="col" name="clear" (click)="clear()">Clear</button>  
+  </div> -->
+</div>

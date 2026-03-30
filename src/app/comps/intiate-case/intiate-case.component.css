@@ -1,0 +1,36 @@
+.search-input-row{
+  padding: 5px;
+}
+.button-container{
+  text-align: justify;
+}
+.header-text {
+  color: #000;
+  margin: 10px;
+  font-family: Helvetica;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+.input-label {
+  color: #737373;
+  font-family: Helvetica;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  margin-bottom: 5px;
+}
+
+.top-margin {
+  margin-top: 10px;
+}
+
+input[type=text], input[type=date] {
+  height: 28px;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  width: 250px;
+}

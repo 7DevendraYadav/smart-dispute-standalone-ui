@@ -1,0 +1,173 @@
+<div class="claim-component">
+  <div class="qualify-dispute child-header">Qualify Dispute</div>
+
+  <div class="">
+    <div class="row">
+      <div class="col">
+        <div class="dispute-reason">
+          <span>Dispute Reason</span>
+          <span class="span">*</span>
+        </div>
+      </div>
+      <br>
+      <div class="rectagle-hover">
+        <select [(ngModel)]="disputeDueReason" (change)="onDisputeReasonChange($event)" class="rectagle-hover-child" required>
+          <option value="option1">I cancelled the merchandise/service</option>
+          <option value="option2">I cancelled the recurring transaction</option>
+          <option value="option3">I have an issue with merchandise/services</option>
+          <option value="option4">I have not received the expected credit</option>
+          <option value="option5">I have not received the merchandise/service</option>
+          <option value="option6">I do not recognize this transaction</option>
+          <option value="option7">I paid for this item by another means</option>
+          <option value="option8">I was charged/credited incorrectly</option>
+          <option value="option9">I have another issue this transaction</option>
+        </select>
+      </div>
+    </div>
+    <!--<p class="f5"><b>Qualify sub Reason</b></p><br>-->
+    <!-- <div class="container1"  *ngIf="showDisputeSubReason">
+          <div class="row">
+            <div class="col">
+              <label for="field1">Dispute sub Reason</label>
+            </div>
+            <select [(ngModel)]="disputeSubReason" *ngIf="showDisputeSubReason">
+              <option value="option1">The merchandise is counterfeit</option>
+              <option value="option2">Goods or Services were either not as described or defective</option>
+            </select>
+          </div>
+      </div> -->
+    <div class="container2">
+     <!-- <div class="qualify-sub-reason">Qualify sub Reason</div> -->
+      <p class="f6">Did the cardholder attempt to resolve the dispute with the merchant?<b class="star">*</b></p>
+      <div class="form-check">
+        <input type="radio" class="form-check-input" name="contactMerchant" value="Yes" 
+        [checked]="smartDisputeObj?.contactMerchant === 'Y'" 
+        (change)="contactMerchantSelectionChange('Y')"> 
+        <label class="form-check-label" for="contactMerchantYes">Yes</label>
+      </div>
+      <div class="form-check">
+        <input type="radio" class="form-check-input" name="contactMerchant" value="No"
+        [checked]="smartDisputeObj?.contactMerchant === 'N'" 
+        (change)="contactMerchantSelectionChange('N')"> 
+        <label class="form-check-label" for="contactMerchantNo">No</label>
+      </div>
+    </div>
+
+    <div class="container3">
+      <p class="f6">What was not received?<b class="star">*</b></p>
+      <div class="form-check">
+        <input type="radio" class="form-check-input" name="Merchandise" value="Merchandise"
+        [checked]="smartDisputeObj?.whatNotReceived === 'Merchandise'" 
+        (change)="whatNotReceivedSelectionChange('Merchandise')"> 
+        <label class="form-check-label" for="Merchandise">Merchandise</label>
+      </div>
+      <div class="form-check">
+        <input type="radio" class="form-check-input" name="Services" value="Services"
+        [checked]="smartDisputeObj?.whatNotReceived === 'Services'" 
+        (change)="whatNotReceivedSelectionChange('Services')"> 
+        <label class="form-check-label" for="Services">Services</label>
+      </div>
+    </div>
+    <br>
+    <div class="">
+      <div class="row">
+        <div class="col">
+          <label for="field1" class="f6">What was the last expected receipt date?<b class="star">*</b></label>
+        </div>
+        <div class="rectagle-hover">
+          <input type="date" id="field1" name="lastExpectedReceiptDate"
+          (input)="captureLastExpectedReceipt($event, 'date')">
+        </div>
+      </div>
+      
+      <br>
+      <div class="">
+        <div class="row">
+          <div class="col">
+            <label for="field1" class="f6">
+              What was the last expected receipt time?<b class="star">*</b>
+            </label>
+          </div>
+          </div>
+         
+          <br>
+          <div class="">
+            <div class="row">
+              <div class="col">
+                <div class="dispute-reason">
+                  <span>Is Fraud</span>
+                  <span class="span">*</span>
+                </div>
+              </div>
+              <br>
+          <div class="rectagle-hover">
+            <select [(ngModel)]="isFraud" (change)="onIsFraudChange($event)" class="rectagle-hover-child" required>
+              <option value="true">Yes</option>
+              <option value="false">No</option>
+              
+            </select>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col">
+            <label for="amount" class="f6">Amount:<b class="star">*</b></label>
+          </div>
+          <div class="rectagle-hover">
+            <input type="number" id="amount" name="amount" [(ngModel)]="amount" (change)="onAmountChange($event)">
+          </div>
+      </div>
+      <div class="row">
+          <div class="col">
+            <label for="riskAssessment" class="f6">Risk Assessment:<b class="star">*</b></label>
+          </div>
+          <div class="rectagle-hover">
+            <select [(ngModel)]="riskAssessment" id="riskAssessment" (change)="onRiskAssessmentChange($event)">
+              <option value="Low">Low</option>
+              <option value="High">High</option>
+            </select>
+          </div>
+      </div>
+      
+          <!-- <p class="p1">Supporting documents</p>
+          <p class="dialoguebox"><b class="text1">Attachments with PDF, JPEG and TIFF formats are only supported up to
+              10 MB file size.</b></p>
+
+          <table class="table-bordered">
+            <thead class="thead">
+              <tr>
+                <th>Required Documents</th>
+                <th>Mandatory / Optional</th>
+                <th>Document Name</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td *ngIf="selectedFile" class="selectedFile">{{ selectedFile.name }}</td>
+                <span *ngIf="selectedFile" class="cancel-icon" (click)="showConfirmationDialog()">❌</span>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="confirmation-dialog" *ngIf="showDialog">
+            <p>Are you sure you want to remove the file?</p>
+            <button (click)="removeFile()" name="yes">Yes</button>
+            <button (click)="cancelRemoval()" name="no">No</button>
+          </div>
+
+          <div>
+            <span class="file1"></span>
+            <u class="u"><b class="choosefile" (click)="chooseFile()">Choose file</b>
+            </u>
+          </div> -->
+          <br>
+            <!-- <div class="button-container">
+              <button type="button" (click)="submit()" id="submit">Submit</button>
+              <button type="button" (click)="clear()" id="clear">Cancel</button>
+            </div> -->
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+

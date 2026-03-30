@@ -1,0 +1,19 @@
+<table class="table">
+    <thead>
+        <tr>
+            <th>Process Instance ID</th>
+            <th>Transaction Reference Number</th>
+            <th>Pending User Task</th>
+            <th>Case ID</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let item of infoTaskList">
+            <td>{{ item.processInstanceId }}</td>
+            <td>{{ item.transactionReferenceNumber === "null" ? "" : item.transactionReferenceNumber }}</td>
+            <td>{{ item.pendingUserTask !== "Customer Info"?"Not for Post-Info of Customer":"Add Post-Info of Customer"
+                }}</td>
+            <td><a href="/customer/{{ item.caseId }}/post-info">{{ item.caseId }}</a></td>
+        </tr>
+    </tbody>
+</table>

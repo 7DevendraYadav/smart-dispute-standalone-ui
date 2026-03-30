@@ -1,0 +1,52 @@
+import { ClaimDetail } from "./ClaimDetail";
+import { DisputeQuestionnaire } from "../DisputeQuestionnaire";
+import { GlobalCustomerDetail } from "./GlobalCustomerDetail";
+import { TransactionDetail } from "./TransactionDetails";
+import { GlobalTransactionDetail } from "./GlobalTransactionDetail";
+import { DisputeQualify } from "../DisputeQualify";
+import { ProcessAuthorization } from "../ProcessAuthorization";
+
+export class  SmartDisputeDetail {
+    id?: number;
+    caseId?:number;
+    duplicate?:boolean;
+    status?: string;
+    owner?: string;
+    createdBy?: string;
+    createdOn?: Date;
+    lastUpdatedBy?: string;
+    lastUpdatedOn?: Date;
+    customerDetail?: GlobalCustomerDetail;
+    claimDetail?:ClaimDetail;
+    disputeQuestionnaire?:DisputeQuestionnaire;
+    disputeQualify?: DisputeQualify;
+    processAuthoriztion?:ProcessAuthorization;
+    processduplicationsdetailsData?:TransactionDetail;
+    fraudType?: string;
+    totalRecovered?: number;
+    disputeAmount?: number;
+    chargeBack?: number;
+    postAmount?: number;
+    chargedCardHolder?: number;
+    writtenOff?: number;
+    totalOutStanding?: number;
+    processDuplicate?: boolean;
+    fraudIndicator?: boolean;
+    proceedWithDuplicate?: string;
+    duplicateCaseId?: number;
+    needOrderDetailsHelp?: string;
+    contactMerchant?: string;
+    whatNotReceived?: string;
+    lastExpectedReceiptDate?: Date;
+    lastExpectedReceiptTime?: Date;
+    disputeDueReason?: string;
+    validationProcessingOption?: string;
+    disputeCategory?: string;
+    isFraud?:boolean;
+    riskAssessment?:String ;
+    amount?:number ;
+    authorizationNeeded?:boolean;
+    isAuthorised?:boolean;
+
+    selectedTransactions?:GlobalTransactionDetail;
+}

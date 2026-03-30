@@ -1,0 +1,51 @@
+<div class="case-registered-component">
+  <!-- <div class="row mt-4"> -->
+    <div class="col-md-12">
+      <!-- <div class="card"> -->
+        <h4>Transaction Details</h4>
+
+        <div>
+
+          <p *ngIf="msg">{{ msg }}</p>
+          <table *ngIf="duplicateSmartDisputeObj?.customerDetail?.transactions" class="transaction-table">
+            <thead>
+              <tr>
+                <th class="header-cell">Transaction id</th>
+                <th class="header-cell">Transaction amount</th>
+                <th class="header-cell">Posted amount</th>
+                <th class="header-cell">Transaction date</th>
+                <th class="header-cell">Posted date</th>
+                <th class="header-cell">Merchant Description</th>
+                <th class="header-cell">City/phone</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr *ngFor="let transaction of duplicateSmartDisputeObj?.customerDetail?.transactions" class="data-row">
+                <td class="data-cell">{{ transaction.id }}</td>
+                <td class="data-cell">{{ transaction.tranAmt }}</td>
+                <td class="data-cell">{{ transaction.refNo }}</td>
+                <td class="data-cell">{{ transaction.tranDt }}</td>
+                <td class="data-cell">{{ transaction.disputeAmount }}</td>
+                <td class="data-cell">{{ transaction.merchantDescription }}</td>
+                <td class="data-cell">{{ transaction.disputeAmount }}</td>
+              </tr>
+            </tbody>
+          </table>
+          
+            
+          <!-- </div> -->
+
+        </div>
+      <!-- </div> -->
+    </div>
+  <!-- </div> -->
+  <div>
+
+    <div class="onsubmitmessage">
+      <div class="rectangle-div">
+        <div class="on-submit-instruction"><b>Case registered successfully! Please login on <a href="http://localhost:8080/tasklist/instances">Case Management.</a></b></div>
+      </div>
+      <div>
+        <br>
+      </div>
+</div>

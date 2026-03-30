@@ -1,0 +1,97 @@
+<!-- <div class="header"></div> -->
+<div class="dispute-validation-component">
+  <div class="child-header">Dispute Validation Summary</div>
+
+  <!--<div *ngIf="disputeValidatationData">
+    <p *ngIf="msg">{{ msg }}</p>
+   
+        <p>Dispute Category: {{ disputeValidatationData.disputeResaon }}</p>
+        <p>Dispute Sub Category: {{ disputeValidatationData.disputeSubReason }}</p>
+        <p>Dispute Amount: {{ disputeValidatationData.amountDispute }}</p>
+    </div>-->
+  <!-- <div class="container">
+      <div class="row">
+        <div class="col2">
+          <label for="field1">Dispute Sub Category</label>
+        </div>
+        <div class="col1">
+          <div *ngIf="disputeValidatationData">
+            <p>{{ disputeValidatationData.disputeSubReason }}</p>
+         </div>
+         </div>
+      </div> -->
+  <div class="row input-row">
+    <div class="col-4">
+      <div class="label">
+        <label for="field1" class="input-label">Dispute Category</label>
+      </div>
+      <div class="col1">
+        <div *ngIf="disputeValidatationData">
+          <div>{{ disputeValidatationData.disputeCategory}}</div>
+        </div>
+      </div>
+    </div>
+    <div class="rectangle-div">
+      <div class="visa-validation-text">One or more of visa's validation rules have failed meaning the issuer will likely be
+        found liable for the dispute. See VCR tab below for specific outcomes. </div>
+    </div>
+    <!-- <p class="bordered-content">One or more of visa's validation rules have failed meaning the issuer will likely be
+      found liable for the dispute. See VCR tab below for specific outcomes</p> -->
+    <!-- <div class="row input-row"> -->
+      <div class="col-4">
+        <div class="label">
+          <label for="field1" class="input-label">Dispute Amount</label>
+        </div>
+        <div class="col1">
+          <div *ngIf="disputeValidatationData">
+            <div>{{ disputeValidatationData.disputeAmount }}</div>
+          </div>
+        </div>
+        <div class="processMessage">
+          <p>Select an option for further processing<b class="star">*</b></p>
+        </div>
+        <div class="radio-btn">
+          <div class="">
+            <input type="radio" name="cardholder" value="Cardholder liable" 
+            [checked]="smartDisputeObj?.validationProcessingOption === 'Cardholder liable'" 
+            (change)="validationProcessingOptionChange('Cardholder liable')"> 
+            <label for="cardholder">Cardholder liable</label>
+          </div>
+
+          <div class="">
+            <input type="radio" id="write-off" value="Write-Off" 
+            [checked]="smartDisputeObj?.validationProcessingOption === 'Write-Off'" 
+            (change)="validationProcessingOptionChange('Write-Off')"> 
+            <label for="write-off">Write-Off</label>
+          </div>
+          <div class="">
+            <input type="radio" id="continuedispute" value="Continue-Dispute" 
+            [checked]="smartDisputeObj?.validationProcessingOption === 'Continue-Dispute'" 
+            (change)="validationProcessingOptionChange('Continue-Dispute')">
+            <label for="continuedispute">Continue-Dispute</label>
+          </div>
+          <div class="">
+            <input type="radio" id="progned" value="Multi prongned" 
+            [checked]="smartDisputeObj?.validationProcessingOption === 'Multi prongned'" 
+            (change)="validationProcessingOptionChange('Multi prongned')">
+            <label for="progned">Multi prongned</label>
+          </div>
+          <div class="">
+            <input type="radio" id="review" value="Review Dispute Questionnaire" 
+            [checked]="smartDisputeObj?.validationProcessingOption === 'Review Dispute Questionnaire'" 
+            (change)="validationProcessingOptionChange('Review Dispute Questionnaire')">
+            <label for="review">Review Dispute Questionnaire</label>
+          </div>
+        <!-- </div> -->
+        <!--<div>
+    <button type="button" (click)="submit()">Submit</button>
+    <button type="button" (click)="clear()">Clear</button>
+   
+  </div>-->
+        <!-- <div class="buttons-container">
+          <button type="button" (click)="submit()">Submit</button>
+          &nbsp;&nbsp;&nbsp;&nbsp;
+          <button type="button" (click)="clear()">Cancel</button>
+        </div> -->
+</div>
+      <!-- <p>dispute-validation works!</p> -->

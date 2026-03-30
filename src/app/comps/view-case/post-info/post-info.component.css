@@ -1,0 +1,144 @@
+.view-transaction-component {
+  margin: 0 50px;
+}
+
+.header {
+  width: 100%;
+  height: 35px;
+  flex-shrink: 0;
+  margin: 0 0 12px 0;
+  background: var(--009-fc-1, #009FC1);
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+
+.view-transaction {
+  width: 241px;
+  font-size: 16px;
+  font-family: Helvetica;
+  color: #000;
+  text-align: left;
+  display: inline-block;
+}
+
+.rectangle-div {
+  width: 100%;
+  border-radius: 6px;
+  background-color: rgba(0, 159, 193, 0.18);
+  height: 50px;
+}
+
+.review-order-details {
+  font-size: 15px;
+  line-height: 140%;
+  font-weight: 500;
+  font-family: 'Helvetica Neue';
+  color: #000;
+  text-align: left;
+  padding: 15px 20px;
+  margin: 12px 0;
+}
+
+.do-the-order {
+  width: 341px;
+  font-size: 16px;
+  font-family: Helvetica;
+  color: #737373;
+  text-align: left;
+  display: inline-block;
+  margin: 12px 0 5px 0;
+}
+
+.button-container {
+  display: flex;
+  margin: 15px 0;
+}
+
+#view_trabsaction_submit {
+  cursor: pointer; /* Show pointer cursor on hover */
+  display: flex;
+  width: 100px;
+  height: 35px;
+  padding: 10px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+
+  border-radius: 8px;
+  background: var(--009-fc-1, #009FC1);
+  border-width: 0;
+  margin-right: 25px;
+}
+
+#view_trabsaction_clear {
+  display: flex;
+  width: 100px;
+  height: 35px;
+  padding: 10px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+
+  cursor: pointer; /* Show pointer cursor on hover */
+}
+
+.issuer-transaction-data {
+  width: 162px;
+  font-size: 16px;
+  font-family: Helvetica;
+  color: #000;
+  text-align: left;
+  margin: 10px 0;
+}
+
+.item-col-3 {
+  flex: 0 0 33.3333%;
+  margin: 5px 0px;
+}
+
+.col {
+  flex: 1;
+  /* margin-right: 150px; Optional: Add spacing between columns */
+}
+
+.anchor-tag-el {
+  font-size: 15px;
+  text-decoration: underline;
+  font-family: Helvetica;
+  color: #009fc1;
+  text-align: left;
+  display: inline-block;
+  margin: 10px;
+}
+
+.do-the-order {
+  /* width: 341px;
+  position: relative; */
+  font-size: 16px;
+  font-family: Helvetica;
+  color: #737373;
+  text-align: left;
+  /* display: inline-block; */
+}
+
+.input-label {
+  color: #737373;
+  font-family: Helvetica;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  margin-bottom: 5px;
+}
+
+input[type=text] {
+  border-radius: 6px;
+  background-color: rgba(0, 159, 193, 0.18);
+  height: 30px;
+  border: none;
+}
+
+.input-row .col-4 {
+  padding: 5px 0px;
+}

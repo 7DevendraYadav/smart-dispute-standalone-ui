@@ -1,0 +1,93 @@
+
+<div class="container">
+  <div class="header-text">Search for Transactions</div>
+  <div class="row search-input-row">
+    <div class="col-4">
+      <div class="label">
+        <label for="field1" class="input-label">Account Number</label>
+      </div>
+      <div class="field-set">
+        <input type="text" id="field1" name="field1" [(ngModel)]="accountNumber" required>
+        <div *ngIf="!accountNumber && formSubmitted" style="color:red;">Account number is required.</div>
+      </div>
+    </div>
+    <div class="col-4">
+      <div class="col">
+        <label for="field2" class="input-label">Posting Amount From</label>
+      </div>
+      <div class="col">
+        <input type="text" id="field2" name="field2" [(ngModel)]="postingAmountFrom">
+      </div>
+    </div>
+    <div class="col-4">
+      <div class="col">
+        <label for="field3" class="input-label">Posting Amount to</label>
+      </div>
+      <div class="col">
+        <input type="text" id="field3" name="field3" [(ngModel)]="postingAmountTo">
+      </div>
+    </div>
+  </div>
+  <div class="row search-input-row">
+    <div class="col-4">
+      <div class="col">
+        <label for="field3" style="display: block;" class="input-label">Reference Number</label>
+      </div>
+      <div class="col">
+        <input type="text" id="field3" name="field3" [(ngModel)]="referenceNumber">
+      </div>
+    </div>
+    <div class="col-4">
+      <div class="col">
+        <label for="field4" class="input-label">Transaction Date from</label>
+      </div>
+      <div class="col">
+        <input type="date" id="field4" name="field4" [(ngModel)]="transactionDateFrom">
+      </div>
+    </div>
+    <div class="col-4">
+      <div class="col">
+        <label for="field5" class="input-label">Transaction Date to</label>
+      </div>
+      <div class="col">
+        <input type="date" id="field5" name="field5" [(ngModel)]="transactionDateTo">
+      </div>
+    </div>
+
+  </div>
+  <div class="row search-input-row">
+    <div class="col-4">
+      <div class="col">
+        <label for="field6" class="input-label">Merchant Category</label>
+      </div>
+      <div class="col">
+        <input type="text" id="field6" name="field6" [(ngModel)]="merchantCategory">
+      </div>
+    </div>
+    <div class="col-4">
+      <div class="col">
+        <label for="field6" class="input-label">Merchant Name</label>
+      </div>
+      <div class="col">
+        <input type="text" id="field6" name="field6" [(ngModel)]="merchantName">
+      </div>
+
+    </div>
+  </div>
+  <div class="row search-input-row">
+    <input type="checkbox" id="field7" name="pending transactions" class="transaction-checkbox" />
+    <label for="field7" class="input-label top-margin">Pending transactions</label>
+  </div>
+  <br/><br/>
+  <div class="row button-container">
+    <div class="col-12">
+        <button id="search" name="search" value="Search" class="button primary" (click)="onSearch()">Search</button>&nbsp;
+        <button id="clear" name="clear" value="Clear" class="button secondary" (click)="clearFields()">Clear</button>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-12" *ngIf="formSubmitted">
+    <app-transaction-details [customerDetail]="searchedData"></app-transaction-details>
+    </div>
+  </div>
+</div>

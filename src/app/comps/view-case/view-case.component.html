@@ -1,0 +1,59 @@
+<div class="container">
+    <div class="row">
+        <div class="col-6">
+            <div class="label">
+                <label for="field1" class="input-label">Case Id :</label>{{smartDisputeObj?.id}}
+            </div>
+        </div>
+        <div class="col-3">
+        </div>
+        <div class="col-3">
+            <div class="col">
+                <label for="field3" class="input-label">Case Status</label> : {{smartDisputeObj?.status}}
+            </div>
+        </div>
+    </div>
+    <br />
+    <div class="row">
+        <div class="col-6">
+            <div class="label">
+                <label for="field1" class="input-label">Owner</label>:{{smartDisputeObj?.owner}}
+            </div>
+        </div>
+        <div class="col-3">
+        </div>
+        <div class="col-3">
+            <div class="col">
+                <label for="field3" class="input-label">Last Modify at</label> : {{smartDisputeObj?.lastUpdatedOn}}
+            </div>
+        </div>
+    </div>
+    <br />
+
+    <div class="row">
+        <!-- <div class="col-1">
+            <br />
+            Menus:
+            <br /><br />
+            <a *ngIf="smartDisputeObj?.duplicate" routerLink="process-duplicate"
+            >Duplicates</a><br /><br />
+            <a routerLink="claim">Qualify Dispute</a><br /><br />
+            <a routerLink="transactions">Transactions</a><br /><br />
+            <a routerLink="authorize">Authorize</a><br /><br />
+            <a routerLink="questionnaire">Questionnaire</a><br /><br />
+            <a routerLink="validation">Validation</a>
+        </div> -->
+        <div class="col-11">
+            <div class="case-content" *ngIf="smartDisputeObj">
+                <!-- <pre>{{smartDisputeObj | json}}</pre> -->
+                <router-outlet smartDisputeObj=smartDisputeObj duplicateSmartDisputeObj=duplicateSmartDisputeObj
+                (updatedDuplicateSmartDisputeObj)="getUpdatedDisputeObject()"></router-outlet>
+            </div>
+
+            <br />
+            <!-- <app-process-duplicates [smartDispObject]=smartDisputeObj></app-process-duplicates> -->
+            <app-action-buttons [updatedSmartDispObj]=updatedSmartDispObj [updatedDuplicateSmartDisputeObj]=updatedDuplicateSmartDisputeObj></app-action-buttons>
+            
+        </div>
+    </div>
+</div>

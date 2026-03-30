@@ -1,0 +1,8 @@
+<div class="button-container">
+    <div *ngFor="let action of actionArray">
+      <button type="button" id={{action.Label}} name={{action.Label}} 
+      (click)="save(action.Label)" class={{action.class}}>
+        {{action.Label}}
+      </button>
+    </div>
+</div>

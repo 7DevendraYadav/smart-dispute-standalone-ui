@@ -1,0 +1,37 @@
+.process-auth-component {
+    margin: 0 50px;
+}
+
+.process-auth-text {
+    width: auto;
+    font-size: 16px;
+    font-family: Helvetica;
+    color: #000;
+    text-align: left;
+    display: inline-block;
+}
+
+.rectangle-div {
+    width: 100%;
+    border-radius: 6px;
+    background-color: rgba(0, 159, 193, 0.18);
+    height: 70px;
+    margin-bottom: 25px;
+}
+
+.review-order-details {
+    font-size: 15px;
+    line-height: 140%;
+    font-weight: 500;
+    font-family: 'Helvetica Neue';
+    color: #000;
+    text-align: left;
+    padding: 15px 20px;
+    margin: 12px 0;
+}
+.dispute-reason {
+    width: 106px;
+    font-size: 14px;
+    font-family: Helvetica;
+    color: #737373;
+  }

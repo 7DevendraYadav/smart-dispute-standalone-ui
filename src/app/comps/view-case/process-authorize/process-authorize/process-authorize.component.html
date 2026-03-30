@@ -1,0 +1,73 @@
+<div class="process-auth-component">
+  <div class="process-auth-text">Process authorization Transactions</div>
+  <div class="rectangle-div">
+    <div class="review-order-details">
+      Selected transactions will be associated with the dispute. <br>
+      -AUTHs, not 100 % matched and therefore not auto-associated, can be associated with the transaction and the process will continue.
+    </div>
+  </div>
+  <div>
+    <p *ngIf="msg">{{ msg }}</p>
+    <table class="table">
+      <thead>
+        <tr>
+          <th>Received from Visa</th>
+          <th>Transaction date</th>
+          <th>Transaction type</th>
+          <th>Transaction amount </th>
+          <th>Merchant name</th>
+          <th>Auth Code</th>
+          <th>ARN</th>
+          <th>Tran Id </th>
+        </tr>
+      </thead>
+      <tbody *ngIf="selectedTransactions.length > 0">
+        <tr *ngFor="let trans of selectedTransactions">
+          <td>{{ trans.tranDt }}</td>
+          <td>{{ trans.tranDt }}</td>
+          <td>{{ trans.tranDesc }}</td>
+          <td>{{ trans.tranAmt }}</td>
+          <td>{{ trans.refNo }}</td>
+          <td>{{ trans.merchantCategory }}</td>
+          <td>{{ trans.merchantName }}</td>
+          <td>{{ trans.tranId }}</td>
+        </tr>
+      </tbody>
+      <!-- <tbody *ngIf="smartDisputeObj?.selectedTransactions.length === 0"> -->
+      <!-- <tbody
+        *ngIf="smartDisputeObj?.selectedTransactions instanceof Array && smartDisputeObj.selectedTransactions.length === 0">
+
+        <tr>
+          <td colspan="8">No transactions to display</td>
+        </tr>
+      </tbody> -->
+    </table>
+  </div>
+  <div class="">
+    <div class="row">
+      <div class="col">
+        <div class="dispute-reason">
+          <span>Is Fraud</span>
+          <span class="span">*</span>
+        </div>
+      </div>
+      <br>
+  <div class="rectagle-hover">
+    <select 
+  [(ngModel)]="isAuthorised" 
+  (ngModelChange)="isAuthorizationCheck($event)" 
+  class="rectagle-hover-child" 
+  required>
+  
+  <option [ngValue]="true">Yes</option>
+  <option [ngValue]="false">No</option>
+</select>
+  </div>
+</div>
+
+  <!-- <div class="button-container">
+    <button type="button" (click)="submit()" id="view_trabsaction_submit">Submit</button>
+    <button type="button" (click)="clear()" id="view_trabsaction_clear">Cancel</button>
+  </div> -->
+
+</div>

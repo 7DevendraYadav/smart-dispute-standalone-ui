@@ -1,0 +1,31 @@
+<div>
+    <h4>Task List</h4>
+    <hr />
+    <table class="table">
+        <thead>
+          <tr>            
+            <th>Case Id</th>
+            <th>Status</th>
+            <th>Account Number</th>
+            <th>Created On</th>
+            <th>Created By</th>
+            <th>Last Updated On</th>
+            <th>lastUpdatedBy</th>
+          </tr>
+        </thead>
+        <tbody *ngIf="tableData">
+          <tr *ngFor="let disputeCase of tableData">
+            <td> <a routerLink="/ViewCase/{{ disputeCase.id }}/claim">{{ disputeCase.id }}</a> </td>
+            <td>{{ disputeCase.status }}</td>
+            <td>{{ disputeCase.customerDetail?.acctNo }}</td>
+            <td>{{ disputeCase.createdOn }}</td>
+            <td>{{ disputeCase.createdBy }}</td>
+            <td>{{ disputeCase.lastUpdatedOn }}</td>
+            <td>{{ disputeCase.lastUpdatedBy }}</td>
+          </tr>
+        </tbody>
+        <tbody *ngIf="!tableData || (tableData && tableData.length==0)">
+          <tr><td colspan="8">No transactions to display</td></tr>
+        </tbody>
+      </table>
+</div>
